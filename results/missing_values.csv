@@ -1,0 +1,5 @@
+table,column,missing
+transactions,product_id,10449
+transactions,gross_revenue,10449
+events,product_id,200371
+events,device_type,40300

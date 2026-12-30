@@ -1,0 +1,4 @@
+hypothesis,effect,effect_metric,p_value
+Discount vs refund flag,0.005205546937923742,Cramer's V,0.5927813683595939
+Relative price vs units,0.020517866310830395,Spearman rho,0.3590851285055591
+Refund vs purchase duration,-0.0070080248395199,Rank-biserial,0.5104366328656105

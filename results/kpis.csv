@@ -1,0 +1,13 @@
+,value
+transactions,103127.0
+customers_registered,100000.0
+customers_transacting,64035.0
+events,2000000.0
+known_revenue_rows,92678.0
+net_revenue,8373966.360000001
+mean_order_revenue,90.3554927814584
+median_order_revenue,68.0
+refund_rate,0.029371551582029923
+purchase_event_share,0.0515635
+customer_session_purchase_share,0.051564505507857405
+missing_revenue,10449.0
